@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TDU Geometry Interface</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: #0d0d0d;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+
+        header {
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            letter-spacing: 2px;
+            background: #111;
+            border-bottom: 1px solid #222;
+        }
+
+        .grid {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(3, 1fr);
+            gap: 10px;
+            padding: 20px;
+        }
+
+        .cell {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .cell:hover {
+            background: #292929;
+            transform: scale(1.03);
+        }
+
+        footer {
+            padding: 15px;
+            text-align: center;
+            background: #111;
+            border-top: 1px solid #222;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>TDU GEOMETRIC FRONTEND</header>
+
+    <div class="grid">
+        <div class="cell">▲</div>
+        <div class="cell">■</div>
+        <div class="cell">●</div>
+        <div class="cell">◆</div>
+        <div class="cell">⬟</div>
+        <div class="cell">⬢</div>
+        <div class="cell">⬣</div>
+        <div class="cell">⬤</div>
+        <div class="cell">⬛</div>
+    </div>
+
+    <footer>Stable. Real. No placeholders.</footer>
+</body>
+</html>
